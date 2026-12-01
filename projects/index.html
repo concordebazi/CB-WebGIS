@@ -1,629 +1,185 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="sv">
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
-
-    <title>Web Design & GIS Projects in Sweden | CB Web & GIS</title>
-
-<meta name="description"
-content="Explore web design, Web GIS and location analysis projects from CB Web & GIS, 
-    including digital solutions created for businesses in Sweden.">
-    <link rel="canonical" href="https://cbwebgis.se/projects/">
-    <link rel="alternate" hreflang="en" href="https://cbwebgis.se/projects/">
-<link rel="alternate" hreflang="sv" href="https://cbwebgis.se/sv/projects/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // Set to true to ask visitors for consent before Google Analytics stores cookies.
+  const COOKIE_CONSENT_ENABLED = false;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag("consent", "default", {
+    analytics_storage: COOKIE_CONSENT_ENABLED ? "denied" : "granted",
+    ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M1N14C6ZLE"></script>
+<script>gtag("js", new Date()); gtag("config", "G-M1N14C6ZLE");</script>
+<title>Projekt – webbplatser, GIS och AI | CB Web &amp; GIS</title>
+<meta name="description" content="Se webbplatser, GIS-plattformar och AI-lösningar vi har byggt: Adams Service, Skogvy, GeoRisk AI, Platsvy och Svarloq.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cbwebgis.se/projects/">
+<link rel="alternate" hreflang="sv" href="https://cbwebgis.se/projects/">
+<link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/projects/">
 <link rel="alternate" hreflang="x-default" href="https://cbwebgis.se/projects/">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title"
-content="Web Design & GIS Projects in Sweden | CB Web & GIS">
-
-<meta property="og:description"
-content="Explore web design, Web GIS and location analysis projects from CB Web & GIS, including digital solutions created for businesses in Sweden.">
-
-<meta property="og:url"
-content="https://cbwebgis.se/projects/">
-
-<meta property="og:type"
-content="website">
-
-<meta property="og:image"
-content="https://cbwebgis.se/images/projects-hero-transparent.png">
-
-<meta property="og:site_name"
-content="CB Web & GIS">
-
-    <link
-    rel="icon"
-    type="image/png"
-    href="../images/cb-webgis-icon.png">
-
-    <link
-    rel="stylesheet"
-    href="../css/style.css">
-
-    <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
-
+<meta property="og:title" content="Projekt – webbplatser, GIS och AI | CB Web &amp; GIS">
+<meta property="og:description" content="Se webbplatser, GIS-plattformar och AI-lösningar vi har byggt: Adams Service, Skogvy, GeoRisk AI, Platsvy och Svarloq.">
+<meta property="og:url" content="https://cbwebgis.se/projects/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cbwebgis.se/images/work/georisk-ai.webp">
+<meta property="og:site_name" content="CB Web &amp; GIS">
+<meta property="og:locale" content="sv_SE">
+<meta name="theme-color" content="#f6f7f5">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/images/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 </head>
-
-
-<body class="projects-page">
-
-
-<header>
-
-    <nav class="navbar">
-
-        <a href="../index.html" class="site-logo">
-
-        <img
-    src="../images/cb-webgis-logo-400.webp"
-    alt="CB Web & GIS logo">
-
-        </a>
-
-
-        <button
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false">
-
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </button>
-
-
-        <ul class="nav-links">
-
-            <li><a href="../index.html">Home</a></li>
-
-            <li><a href="../web/index.html">Web</a></li>
-
-            <li><a href="../gis/index.html">GIS</a></li>
-
-            <li><a href="../ai/index.html">AI Solutions</a></li>
-
-            <li><a href="index.html">Projects</a></li>
-<li>
-    <a href="../pricing/index.html">Pricing</a>
-</li>
-            <li><a href="../about/index.html">About</a></li>
-
-            <li><a href="../contact/index.html">Contact</a></li>
-
-        </ul>
-
-
-     <a
-href="../contact/index.html#contact-form"
-class="nav-btn">
-
-    Get a Free Quote
-
-</a>
-
-    </nav>
-
+<body>
+<a class="skip-link" href="#main">Hoppa till innehållet</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="/" aria-label="CB Web &amp; GIS – startsida">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e6b5c"/><path d="M16 6.5c-4.1 0-7.2 3.1-7.2 7 0 5.2 7.2 12 7.2 12s7.2-6.8 7.2-12c0-3.9-3.1-7-7.2-7z" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="13.6" r="2.6" fill="#fff"/></svg><span class="logo-text">CB Web <span>&amp;</span> GIS</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/web/">Webbdesign</a></li><li><a href="/gis/">GIS & kartor</a></li><li><a href="/ai/">AI</a></li><li><a href="/projects/" aria-current="page">Projekt</a></li><li><a href="/pricing/">Priser</a></li><li><a href="/about/">Om oss</a></li><li class="nav-cta"><a href="/contact/">Begär offert</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="lang-switch" href="/en/projects/" hreflang="en" lang="en" aria-label="In English">EN</a>
+      <a class="btn btn-primary btn-sm" href="/contact/">Begär offert</a>
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Meny">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
-
-
-<main>
-
-    <section class="subpage-hero projects-hero">
-
-        <div class="subpage-hero-content">
-
-            <p class="section-tag">
-                PROJECTS & CASE STUDIES
-            </p>
-
-           <h1>
-    Web Design & GIS Projects
-    for Businesses in Sweden
-</h1>
-
-           <p>
-    Explore selected web design, Web GIS and location analysis
-    projects for businesses in Sweden, showing how practical
-    digital solutions can improve visibility, customer access
-    and location-based decision-making.
-</p>
-
-            <div class="hero-buttons">
-
-                <a
-                href="#featured-projects"
-                class="btn primary-btn">
-
-                    View Projects
-                    <span>→</span>
-
-                </a>
-
-           <a
-href="../contact/index.html#contact-form"
-class="btn secondary-btn">
-
-    Start a Project
-    <span>→</span>
-
-</a>
-                <a
-    href="https://concordebazi.github.io/CB-WebGIS-Demos/"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="btn demo-btn">
-
-    View Live Demos
-    <span>→</span>
-
-</a>
-
-                       </div>
-
-        </div>
-
-
-        <!-- PROJECTS HERO VISUAL -->
-
-      <div class="projects-hero-visual">
-
-<img
-    class="projects-hero-image"
-    src="../images/projects-hero-800.webp"
-    alt="Web design and GIS projects for businesses in Sweden"
-    fetchpriority="high">
-
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Projekt</span>
+    <h1>Lösningar du kan öppna och testa</h1>
+    <p class="lead">Varje projekt nedan är i drift eller går att prova direkt i webbläsaren.</p>
+    
+  </div>
+</section>
+<section class="section">
+<div class="container">
+<div class="grid grid-2"><article class="card work-card">
+  <div class="shot-img"><img src="/images/work/adams-service.webp" alt="Adams Service Bilverkstad – skärmbild" width="1200" height="600" loading="lazy"></div>
+  <div class="work-body">
+    <div class="tag-row"><span class="tag client">Kundprojekt</span><span class="tag">Webbdesign</span><span class="tag">Onlinebokning</span></div>
+    <h2>Adams Service Bilverkstad</h2>
+    <p>Webbplats för en bilverkstad i Linköping. Tydliga tjänstesidor, karta och vägbeskrivning, ring-knapp och onlinebokning av service – i dator och mobil.</p>
+    <a class="more" href="https://adamsservice.se/" target="_blank" rel="noopener">Besök adamsservice.se</a>
+  </div>
+</article><article class="card work-card">
+  <div class="shot-img"><img src="/images/work/skogvy.webp" alt="Skogvy – skärmbild" width="1200" height="600" loading="lazy"></div>
+  <div class="work-body">
+    <div class="tag-row"><span class="tag">GIS-plattform</span><span class="tag">Öppna data</span><span class="tag">AI</span></div>
+    <h2>Skogvy</h2>
+    <p>Karta och rapport för valfri skogsfastighet i Sverige. Sammanställer areal, skyddad mark, avverkning sedan 2002, laserskanning och kulturlämningar från Skogsstyrelsen, Naturvårdsverket, Lantmäteriet och RAÄ.</p>
+    <a class="more" href="https://skogvy.se/" target="_blank" rel="noopener">Öppna Skogvy</a>
+  </div>
+</article><article class="card work-card">
+  <div class="shot-img"><img src="/images/work/georisk-ai.webp" alt="GeoRisk AI – skärmbild" width="1200" height="600" loading="lazy"></div>
+  <div class="work-body">
+    <div class="tag-row"><span class="tag">Web GIS</span><span class="tag">Terränganalys</span><span class="tag">Python</span></div>
+    <h2>GeoRisk AI</h2>
+    <p>Planeringsstöd för centrala Linköping. Lantmäteriets höjdmodell bearbetad i Python till höjd, lutning, sänkor och illustrativa vattennivåscenarier för Stångån – som interaktiva kartlager.</p>
+    <a class="more" href="https://concordebazi.github.io/CB-WebGIS-Demos/georisk-ai/" target="_blank" rel="noopener">Öppna demon</a>
+  </div>
+</article><article class="card work-card">
+  <div class="shot-img"><img src="/images/work/platsvy.webp" alt="Platsvy – skärmbild" width="1200" height="600" loading="lazy"></div>
+  <div class="work-body">
+    <div class="tag-row"><span class="tag">Web GIS</span><span class="tag">Platsanalys</span><span class="tag">Hela Sverige</span></div>
+    <h2>Platsvy</h2>
+    <p>Förstudieverktyg för industrimark. Rita eller sök en plats och få en screening mot natur, förorenad mark, klimatrisker, geologi, fastighetsgränser, grundvatten och planer.</p>
+    <a class="more" href="https://platsvy.se/" target="_blank" rel="noopener">Besök platsvy.se</a>
+  </div>
+</article><article class="card work-card">
+  <div class="shot-img"><img src="/images/work/svarloq.webp" alt="Svarloq – skärmbild" width="1200" height="600" loading="lazy"></div>
+  <div class="work-body">
+    <div class="tag-row"><span class="tag">AI-receptionist</span><span class="tag">Automation</span></div>
+    <h2>Svarloq</h2>
+    <p>AI-receptionist för hantverkare och serviceföretag. Svarar när du inte hinner, tar reda på vad kunden behöver, bokar i kalendern och skickar ett SMS till dig.</p>
+    <a class="more" href="https://svarloq.com/" target="_blank" rel="noopener">Besök svarloq.com</a>
+  </div>
+</article></div>
 </div>
-
-    </section>
-
-
-    <section
-    id="featured-projects"
-<section
-    id="featured-projects"
-    class="featured-projects-section">
-
-    <div class="section-container">
-
-        <p class="section-tag">
-            FEATURED PROJECT
-        </p>
-
-        <h2>
-            From Business Need
-            to Digital Solution
-        </h2>
-
-        <p class="section-intro">
-            A real example of how a local business can use
-            a modern website to present services, simplify
-            customer contact and support online bookings.
-        </p>
-
-
-        <article class="featured-case-study">
-
-            <div class="case-study-visual">
-
-                <div class="case-study-browser">
-
-                    <div class="case-browser-top">
-
-                        <span></span>
-                        <span></span>
-                        <span></span>
-
-                    </div>
-
-                    <div class="case-browser-screen">
-
-                        <span class="case-label">
-                            LIVE WEBSITE
-                        </span>
-
-                        <h3>
-                            ADAMS SERVICE
-                        </h3>
-
-                        <p>
-                            Bilverkstad
-                        </p>
-
-                        <div class="case-demo-button">
-                            BOKA SERVICE
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <div class="case-study-content">
-
-                <p class="section-tag">
-                    WEB DESIGN • BOOKING
-                </p>
-
-                <h2>
-                    Adams Service
-                    Bilverkstad
-                </h2>
-
-                <p>
-                    A modern responsive website created for
-                    a local car workshop in Linköping, Sweden.
-                </p>
-
-                <p>
-                    The solution gives customers clear access
-                    to workshop services, contact information
-                    and an online booking system across desktop
-                    and mobile devices.
-                </p>
-
-
-                <div class="case-study-features">
-
-                    <span>✓ Responsive Website</span>
-
-                    <span>✓ Online Booking</span>
-
-                    <span>✓ Service Pages</span>
-
-                    <span>✓ Mobile Friendly</span>
-
-                </div>
-
-
-                <a
-                href="https://concordebazi.github.io/AdamsServiceBilverkstad/index.html"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn primary-btn">
-
-                    View Live Website
-                    <span>→</span>
-
-                </a>
-
-            </div>
-
-        </article>
-        <article class="featured-case-study gis-case-study">
-
-    <div class="case-study-visual">
-
-        <div class="case-study-browser">
-
-            <div class="case-browser-top">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </div>
-
-            <div class="case-browser-screen gis-project-screen">
-
-                <span class="case-label">
-                    WEB GIS
-                </span>
-
-                <h3>
-                    Business Service Area Map
-                </h3>
-
-                <p>
-                    Interactive mapping concept
-                </p>
-
-                <div class="case-map-demo">
-
-                    <span class="map-dot dot-one"></span>
-                    <span class="map-dot dot-two"></span>
-                    <span class="map-dot dot-three"></span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <div class="case-study-content">
-
-        <p class="section-tag">
-            GIS • WEB MAPPING
-        </p>
-
-        <h2>
-            Business Service
-            Area Map
-        </h2>
-
-        <p>
-            A Web GIS concept designed for businesses that need
-            to show service areas, delivery zones, locations,
-            projects or geographic coverage.
-        </p>
-
-        <p>
-            Interactive maps can make location-based information
-            easier for customers to understand while also giving
-            the business a more useful digital presence.
-        </p>
-
-
-        <div class="case-study-features">
-
-            <span>✓ Interactive Mapping</span>
-
-            <span>✓ Service Areas</span>
-
-            <span>✓ Location Data</span>
-
-            <span>✓ Web GIS</span>
-
-        </div>
-
-
-        <a
-        href="../gis/index.html"
-        class="btn primary-btn">
-
-            Explore GIS Solutions
-            <span>→</span>
-
-        </a>
-
-    </div>
-
-</article>
-<article class="featured-case-study analysis-case-study">
-
-    <div class="case-study-visual">
-
-        <div class="case-study-browser">
-
-            <div class="case-browser-top">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </div>
-
-            <div class="case-browser-screen analysis-project-screen">
-
-                <span class="case-label">
-                    GIS ANALYSIS
-                </span>
-
-                <h3>
-                    Location Analysis
-                </h3>
-
-                <p>
-                    Turning geographic data into business insight
-                </p>
-
-                <div class="analysis-demo">
-
-                    <div class="analysis-bar bar-a"></div>
-
-                    <div class="analysis-bar bar-b"></div>
-
-                    <div class="analysis-bar bar-c"></div>
-
-                    <div class="analysis-bar bar-d"></div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <div class="case-study-content">
-
-        <p class="section-tag">
-            GIS • BUSINESS INTELLIGENCE
-        </p>
-
-        <h2>
-            Location Analysis
-            for Better Decisions
-        </h2>
-
-        <p>
-            Geographic analysis can help businesses understand
-            customer areas, accessibility, competition,
-            service coverage and potential new locations.
-        </p>
-
-        <p>
-            By combining maps with business information,
-            location data becomes easier to understand
-            and more useful for planning.
-        </p>
-
-
-        <div class="case-study-features">
-
-            <span>✓ Customer Areas</span>
-
-            <span>✓ Service Coverage</span>
-
-            <span>✓ Accessibility</span>
-
-            <span>✓ Location Planning</span>
-
-        </div>
-
-
-<a
-    href="../gis/location-analysis/index.html"
-    class="btn primary-btn">
-
-    Explore GIS Analysis
-    <span>→</span>
-
-</a>
-
-    </div>
-
-</article>
-    </div>
-
 </section>
-     <section class="web-cta-section">
-
-    <div class="section-container">
-
-        <div class="web-cta-card">
-
-            <p class="section-tag">
-                HAVE A PROJECT IN MIND?
-            </p>
-
-            <h2>
-                Let’s Build Something
-                Useful for Your Business
-            </h2>
-
-            <p>
-                Whether you need a modern website,
-                an interactive map or a practical AI solution,
-                CB Web & GIS can help turn your idea
-                into a working digital solution.
-            </p>
-<a
-href="../contact/index.html#contact-form"
-class="btn primary-btn">
-
-    Start Your Project
-    <span>→</span>
-
-</a>
-
-        </div>
-
-    </div>
-
+<section class="section section-alt">
+<div class="container">
+<div class="section-head"><span class="eyebrow">Demos</span><h2>Fler GIS-demos</h2><p>Mindre exempel som visar vad en karta kan göra för olika typer av företag.</p></div><div class="demo-list"><a class="demo" href="https://concordebazi.github.io/CB-WebGIS-Demos/business-map/" target="_blank" rel="noopener"><strong>Interaktiv företagskarta ↗</strong><span>Platser med filter, sök, ritverktyg och närhetsanalys.</span></a><a class="demo" href="https://concordebazi.github.io/CB-WebGIS-Demos/pizza-delivery/" target="_blank" rel="noopener"><strong>Leveranszoner ↗</strong><span>Leveransområden, efterfrågan som värmekarta och ruttplanering för restauranger.</span></a><a class="demo" href="https://concordebazi.github.io/CB-WebGIS-Demos/mobile-mechanic/" target="_blank" rel="noopener"><strong>Mobil serviceplanering ↗</strong><span>Bokningar fördelas på mobila mekaniker med optimerade körrutter.</span></a><a class="demo" href="https://concordebazi.github.io/CB-WebGIS-Demos/smart-projektplanering/" target="_blank" rel="noopener"><strong>Projekt- och fordonsplanering ↗</strong><span>Team och maskiner fördelas på projektplatser utifrån verkliga vägavstånd.</span></a></div><p class="mt-32"><a href="https://concordebazi.github.io/CB-WebGIS-Demos/" target="_blank" rel="noopener">Alla demos ↗</a></p>
+</div>
 </section>
-
-
-
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Berätta vad du behöver</h2>
+        <p>Ett kort meddelande räcker. Du får svar inom en arbetsdag och en fast offert innan något arbete börjar.</p>
+      </div>
+      <div class="cta-contact">
+        <a class="btn btn-primary" href="/contact/">Begär kostnadsfri offert →</a>
+        <a href="mailto:concorde@cbwebgis.se">concorde@cbwebgis.se</a>
+        <a href="tel:+46737746265">073-774 62 65</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="site-footer">
-
-    <div class="footer-container">
-
-        <div class="footer-main">
-
-            <div class="footer-brand">
-
-                <a href="../index.html" class="footer-site-logo">
-
-                  <img
-    src="../images/cb-webgis-logo-400.webp"
-    alt="CB Web & GIS logo">
-
-                </a>
-
-                <p>
-                    Modern websites, interactive maps and
-                    practical GIS solutions for businesses.
-                </p>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <h3>Services</h3>
-
-                <a href="../web/index.html">
-                    Web Design
-                </a>
-
-                <a href="../gis/index.html">
-                    GIS Solutions
-                </a>
-
-                <a href="../ai/index.html">
-                    AI Automation
-                </a>
-
-                <a href="../contact/index.html#contact-form">
-                    Request a Quote
-                </a>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <h3>Explore</h3>
-
-                <a href="../projects/index.html">
-                    Projects
-                </a>
-<a href="../pricing/index.html">
-    Pricing
-</a>
-                <a href="../about/index.html">
-                    About
-                </a>
-
-                <a href="../contact/index.html">
-                    Contact
-                </a>
-
-                <a href="../sv/index.html">
-                    🇸🇪 Svenska
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="footer-bottom">
-
-            <p>
-                © 2026 CB Web & GIS. All rights reserved.
-            </p>
-
-            <a href="#">
-                Back to top ↑
-            </a>
-
-        </div>
-
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e6b5c"/><path d="M16 6.5c-4.1 0-7.2 3.1-7.2 7 0 5.2 7.2 12 7.2 12s7.2-6.8 7.2-12c0-3.9-3.1-7-7.2-7z" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="13.6" r="2.6" fill="#fff"/></svg><span class="logo-text">CB Web <span>&amp;</span> GIS</span></a>
+        <p class="tagline">Webbplatser, interaktiva kartor och praktisk AI för företag och organisationer i Sverige.</p>
+      </div>
+      <div>
+        <h3>Tjänster</h3>
+        <ul>
+          <li><a href="/web/">Webbdesign</a></li>
+          <li><a href="/gis/">GIS & kartor</a></li>
+          <li><a href="/ai/">AI</a></li>
+          <li><a href="/pricing/">Priser</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Företaget</h3>
+        <ul>
+          <li><a href="/projects/">Projekt</a></li>
+          <li><a href="/about/">Om oss</a></li>
+          <li><a href="/contact/">Kontakt</a></li>
+          <li><a href="/webbdesign-linkoping/">Webbdesign i Linköping</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <ul>
+          <li><a href="mailto:concorde@cbwebgis.se">concorde@cbwebgis.se</a></li>
+          <li><a href="tel:+46737746265">073-774 62 65</a></li>
+          <li>Göteborg · uppdrag i hela Sverige</li>
+        </ul>
+      </div>
     </div>
-
+    <div class="footer-bottom">
+      <span>© 2026 CB Web &amp; GIS · Concorde Bazimaziki. Alla rättigheter förbehållna.</span>
+      <a href="/en/">English version</a>
+    </div>
+  </div>
 </footer>
-
-<script src="../js/script.js"></script>
-
-
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookies och statistik">
+  <h2>Cookies och statistik</h2>
+  <p>Vi använder valfria analyscookies för att förstå hur webbplatsen används och förbättra den.</p>
+  <div class="cookie-actions">
+    <button id="reject-cookies" class="btn btn-ghost btn-sm" type="button">Avvisa</button>
+    <button id="accept-cookies" class="btn btn-primary btn-sm" type="button">Acceptera</button>
+  </div>
+</div>
+<script src="/js/site.js"></script>
 </body>
-
 </html>

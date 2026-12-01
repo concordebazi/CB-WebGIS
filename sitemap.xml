@@ -1,78 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://cbwebgis.se/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/web/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/gis/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/gis/location-analysis/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/ai/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/projects/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/pricing/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/about/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/contact/</loc>
-    </url>
-      <url>
-        <loc>https://cbwebgis.se/sv/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/web/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/gis/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/gis/location-analysis/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/ai/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/projects/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/pricing/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/about/</loc>
-    </url>
-
-    <url>
-        <loc>https://cbwebgis.se/sv/contact/</loc>
-    </url>
-    <url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cbwebgis.se/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/web/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/web/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/web/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/web/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/gis/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/gis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/gis/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/gis/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/gis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/gis/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/ai/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/ai/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/pricing/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/pricing/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/about/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/about/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/about/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://cbwebgis.se/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://cbwebgis.se/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbwebgis.se/en/contact/"/>
+  </url>
+  <url>
     <loc>https://cbwebgis.se/webbdesign-linkoping/</loc>
-</url>
-
+  </url>
 </urlset>
