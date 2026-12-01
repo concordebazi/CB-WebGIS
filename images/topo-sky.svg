@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><defs><filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>
-.b{fill:none;stroke:#7fd3ff;stroke-opacity:.13;stroke-width:1;stroke-linejoin:round}
+.b{fill:none;stroke:#1d6fb8;stroke-opacity:.16;stroke-width:1;stroke-linejoin:round}
 .b .m{stroke-opacity:.22;stroke-width:1.5}
-.g{fill:none;stroke:#5eead4;stroke-width:1.6;stroke-linecap:round;filter:url(#glow)}
-.f{stroke-dasharray:9 91;stroke-opacity:.6;animation:flow linear infinite}
-.f.r{animation-direction:reverse;stroke:#7dd3fc}
+.g{fill:none;stroke:#0ea5e9;stroke-width:1.6;stroke-linecap:round;filter:url(#glow)}
+.f{stroke-dasharray:9 91;stroke-opacity:.7;animation:flow linear infinite}
+.f.r{animation-direction:reverse;stroke:#14b8a6}
 .drift{animation:drift 40s ease-in-out infinite alternate;transform-origin:50% 50%}
 @keyframes flow{to{stroke-dashoffset:-100}}
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-30px,14px) scale(1.035)}}
